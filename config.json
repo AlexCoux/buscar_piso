@@ -1,0 +1,86 @@
+{
+  "filtros": {
+    "precio_max": 1600,
+    "precio_min": 900,
+    "habitaciones_min": 3,
+    "m2_min": 60,
+    "excluir_temporada": true,
+    "m2_urgente": 95,
+    "amueblado": "obligatorio_o_desconocido",
+    "eur_m2_estafa_centrico": 12,
+    "eur_m2_estafa_ampliado": 9
+  },
+  "barrios_excluidos": [
+    "Aravaca",
+    "Plantío",
+    "Valdemarín",
+    "Valdezarza",
+    "Casa de Campo"
+  ],
+  "palabras_excluidas": [
+    "alquiler de habitaci",
+    "se alquila habitaci",
+    "habitación en piso compartido",
+    "alquiler por habitaciones",
+    "temporada",
+    "temporal",
+    "solo estudiantes",
+    "curso escolar",
+    "meses de septiembre a junio",
+    "spacest",
+    "roomless"
+  ],
+  "fotocasa_distritos": [
+    "centro",
+    "chamberi",
+    "barrio-de-salamanca",
+    "retiro",
+    "arganzuela",
+    "chamartin",
+    "tetuan",
+    "moncloa-aravaca",
+    "latina",
+    "carabanchel",
+    "usera",
+    "puente-de-vallecas",
+    "moratalaz",
+    "ciudad-lineal"
+  ],
+  "pisoscom_distritos": [
+    "madrid_capital_centro",
+    "chamberi_distrito",
+    "madrid_capital_salamanca",
+    "madrid_capital_retiro",
+    "arganzuela",
+    "madrid_capital_chamartin",
+    "tetuan",
+    "moncloa_aravaca",
+    "latina",
+    "madrid_capital_carabanchel",
+    "madrid_capital_usera",
+    "puente_de_vallecas",
+    "moratalaz",
+    "ciudad_lineal"
+  ],
+  "max_avisos_primera_vez": 5,
+  "distritos_centricos": [
+    "Centro",
+    "Chamberí",
+    "Salamanca",
+    "Retiro",
+    "Arganzuela",
+    "Chamartín",
+    "Tetuán",
+    "Moncloa"
+  ],
+  "distritos_ampliados": [
+    "Latina",
+    "Carabanchel",
+    "Usera",
+    "Puente de Vallecas",
+    "Moratalaz",
+    "Ciudad Lineal"
+  ],
+  "comprobar_retirados_cada_min": 30,
+  "distritos_desactivados": []
+}
