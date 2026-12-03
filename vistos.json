@@ -23,8 +23,8 @@
  "fc-191015946": {
   "visto": "2026-11-20T20:22",
   "ok": false,
-  "motivo": "temporada",
-  "precio": 900,
+  "motivo": "precio 820",
+  "precio": 820,
   "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/television-no-amueblado/191015946/d"
  },
  "fc-190180997": {
@@ -142,15 +142,15 @@
  "fc-191016150": {
   "visto": "2026-11-20T20:22",
   "ok": false,
-  "motivo": "temporada",
-  "precio": 940,
+  "motivo": "precio 880",
+  "precio": 880,
   "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/television-no-amueblado/191016150/d"
  },
  "fc-191016027": {
   "visto": "2026-11-20T20:22",
   "ok": false,
-  "motivo": "precio 870",
-  "precio": 870,
+  "motivo": "precio 790",
+  "precio": 790,
   "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/television-no-amueblado/191016027/d"
  },
  "fc-190895454": {
@@ -360,7 +360,7 @@
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "pequeño",
-  "precio": 1500,
+  "precio": 1450,
   "url": "https://www.pisos.com/alquilar/piso-justicia_chueca28004-68433166548_101800/"
  },
  "pc-68417187441.104700": {
@@ -416,7 +416,7 @@
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "faltan datos",
-  "precio": 900,
+  "precio": 820,
   "url": "https://www.pisos.com/alquilar/piso-centro_embajadores_lavapies28012-68423655767_109200/"
  },
  "pc-67511016321.106400": {
@@ -730,7 +730,7 @@
    ]
   ],
   "avisado": "2026-11-21T12:21",
-  "comprobado": 1796202045.6499186
+  "comprobado": 1796297059.5170684
  },
  "pc-69186405901.100600": {
   "visto": "2026-11-20T20:22",
@@ -868,7 +868,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202046.9318073
+  "comprobado": 1796297062.0433493
  },
  "pc-65906541224.106100": {
   "visto": "2026-11-20T20:22",
@@ -943,13 +943,13 @@
    ]
   ],
   "avisado": "2026-11-21T12:21",
-  "comprobado": 1796202049.2032425
+  "comprobado": 1796297063.4373672
  },
  "pc-69226841160.109300": {
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "pequeño",
-  "precio": 1500,
+  "precio": 1400,
   "url": "https://www.pisos.com/alquilar/piso-concepcion28027-69226841160_109300/"
  },
  "pc-69174106849.106100": {
@@ -1031,10 +1031,22 @@
  },
  "pc-69246095322.109200": {
   "visto": "2026-11-20T20:22",
-  "ok": false,
-  "motivo": "amueblado=no",
+  "ok": true,
+  "motivo": "",
   "precio": 1495,
-  "url": "https://www.pisos.com/alquilar/piso-retiro_pacifico-69246095322_109200/"
+  "url": "https://www.pisos.com/alquilar/piso-retiro_pacifico-69246095322_109200/",
+  "msgs": [
+   [
+    "6223076851",
+    258
+   ],
+   [
+    "6223076851",
+    259
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297067.8469017
  },
  "pc-69264407314.100500": {
   "visto": "2026-11-20T20:22",
@@ -1152,14 +1164,14 @@
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "faltan datos",
-  "precio": 940,
+  "precio": 880,
   "url": "https://www.pisos.com/alquilar/piso-acacias28005-68430591437_109200/"
  },
  "pc-68432046873.109200": {
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "faltan datos",
-  "precio": 870,
+  "precio": 790,
   "url": "https://www.pisos.com/alquilar/piso-acacias28005-68432046873_109200/"
  },
  "pc-67553461397.531150": {
@@ -1501,7 +1513,7 @@
    ]
   ],
   "avisado": "2026-11-27T22:48",
-  "comprobado": 1796202051.784757
+  "comprobado": 1796297070.683571
  },
  "pc-69188221249.101800": {
   "visto": "2026-11-20T20:22",
@@ -1563,7 +1575,7 @@
   "visto": "2026-11-20T20:22",
   "ok": false,
   "motivo": "pequeño",
-  "precio": 1200,
+  "precio": 1190,
   "url": "https://www.pisos.com/alquilar/piso-pau_de_carabanchel28054-69227117077_101800/"
  },
  "pc-69237314791.100500": {
@@ -1583,7 +1595,7 @@
    ]
   ],
   "avisado": "2026-11-21T12:21",
-  "comprobado": 1796202053.5275252
+  "comprobado": 1796297073.3352416
  },
  "pc-69215448211.100500": {
   "visto": "2026-11-20T20:22",
@@ -1602,7 +1614,7 @@
    ]
   ],
   "avisado": "2026-11-21T12:21",
-  "comprobado": 1796202055.3127735
+  "comprobado": 1796297074.9306219
  },
  "pc-68401200465.109200": {
   "visto": "2026-11-20T20:22",
@@ -1909,7 +1921,7 @@
   "visto": "2026-11-21T02:06",
   "ok": false,
   "motivo": "pequeño",
-  "precio": 1375,
+  "precio": 1250,
   "url": "https://www.pisos.com/alquilar/piso-carabanchel_vista_alegre-68394099333_100500/"
  },
  "pc-69169532969.109200": {
@@ -1957,7 +1969,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202057.3594832
+  "comprobado": 1796297077.2070239
  },
  "pc-69182803378.101800": {
   "visto": "2026-11-21T02:06",
@@ -1976,7 +1988,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202058.8582654
+  "comprobado": 1796297082.1440983
  },
  "pc-69212939073.106100": {
   "visto": "2026-11-21T02:06",
@@ -2114,7 +2126,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202061.926294
+  "comprobado": 1796297093.6717503
  },
  "pc-69207085866.109200": {
   "visto": "2026-11-21T02:06",
@@ -2182,7 +2194,7 @@
    ]
   ],
   "avisado": "2026-11-21T14:01",
-  "comprobado": 1796202064.0504081
+  "comprobado": 1796297096.0414941
  },
  "fc-191466736": {
   "visto": "2026-11-22T22:36",
@@ -2221,7 +2233,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202066.3705187
+  "comprobado": 1796297098.6431825
  },
  "fc-190990202": {
   "visto": "2026-11-23T10:51",
@@ -2275,7 +2287,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202069.0093977
+  "comprobado": 1796297101.029196
  },
  "fc-191428602": {
   "visto": "2026-11-23T10:51",
@@ -2322,7 +2334,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202071.7405431
+  "comprobado": 1796297102.8362603
  },
  "fc-187882614": {
   "visto": "2026-11-23T10:51",
@@ -2395,7 +2407,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202074.336924
+  "comprobado": 1796297104.5263696
  },
  "fc-183681219": {
   "visto": "2026-11-23T10:51",
@@ -2414,7 +2426,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202076.1442184
+  "comprobado": 1796297106.8627207
  },
  "pc-69169246525.100500": {
   "visto": "2026-11-23T10:51",
@@ -2664,7 +2676,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202078.6303134
+  "comprobado": 1796297109.8770509
  },
  "pc-67542948993.100200": {
   "visto": "2026-11-23T10:51",
@@ -2809,7 +2821,7 @@
    ]
   ],
   "avisado": "2026-11-23T10:51",
-  "comprobado": 1796202079.9367275
+  "comprobado": 1796297111.3977478
  },
  "pc-68368314836.109800": {
   "visto": "2026-11-23T10:51",
@@ -2849,8 +2861,8 @@
  "pc-68335588893.106100": {
   "visto": "2026-11-23T10:51",
   "ok": false,
-  "motivo": "precio 1640",
-  "precio": 1640,
+  "motivo": "amueblado=no",
+  "precio": 1580,
   "url": "https://www.pisos.com/alquilar/piso-chamartin_prosperidad-68335588893_106100/"
  },
  "pc-69189432299.104700": {
@@ -3220,7 +3232,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202081.9486372
+  "comprobado": 1796297114.7937376
  },
  "fc-191048576": {
   "visto": "2026-11-23T11:01",
@@ -3246,7 +3258,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202083.3685164
+  "comprobado": 1796297116.6273315
  },
  "fc-186966003": {
   "visto": "2026-11-23T11:01",
@@ -3265,7 +3277,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202085.2601657
+  "comprobado": 1796297119.1451294
  },
  "fc-191413542": {
   "visto": "2026-11-23T11:01",
@@ -3332,7 +3344,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202087.4155
+  "comprobado": 1796297121.0643814
  },
  "fc-189258331": {
   "visto": "2026-11-23T11:01",
@@ -3351,7 +3363,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202088.7694583
+  "comprobado": 1796297122.9461892
  },
  "fc-190172238": {
   "visto": "2026-11-23T11:01",
@@ -3377,7 +3389,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202090.3628495
+  "comprobado": 1796297124.5713122
  },
  "fc-188020595": {
   "visto": "2026-11-23T11:01",
@@ -3396,7 +3408,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202093.0032601
+  "comprobado": 1796297127.264863
  },
  "fc-191450322": {
   "visto": "2026-11-23T11:01",
@@ -3436,7 +3448,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:02",
-  "comprobado": 1796202095.2900722
+  "comprobado": 1796297129.8712318
  },
  "fc-191461192": {
   "visto": "2026-11-23T11:01",
@@ -3495,7 +3507,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202097.1048937
+  "comprobado": 1796297132.4146662
  },
  "fc-183303039": {
   "visto": "2026-11-23T11:01",
@@ -3521,7 +3533,7 @@
    ]
   ],
   "avisado": "2026-11-23T11:01",
-  "comprobado": 1796202099.0868323
+  "comprobado": 1796297134.2869592
  },
  "pc-69237723768.109200": {
   "visto": "2026-11-23T11:01",
@@ -3793,7 +3805,7 @@
   "visto": "2026-11-23T11:41",
   "ok": false,
   "motivo": "pequeño",
-  "precio": 1300,
+  "precio": 1195,
   "url": "https://www.pisos.com/alquilar/piso-cortes_huertas28014-69222693659_109200/"
  },
  "id-113146970": {
@@ -3876,7 +3888,7 @@
    ]
   ],
   "avisado": "2026-11-23T17:41",
-  "comprobado": 1796202100.2898974
+  "comprobado": 1796297136.4431992
  },
  "pc-69240603777.109200": {
   "visto": "2026-11-23T17:41",
@@ -3944,7 +3956,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202102.176929
+  "comprobado": 1796297139.1485293
  },
  "fc-191488985": {
   "visto": "2026-11-27T13:50",
@@ -3990,7 +4002,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202103.5289772
+  "comprobado": 1796297141.6603558
  },
  "fc-191493555": {
   "visto": "2026-11-27T13:50",
@@ -4009,7 +4021,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202106.4538212
+  "comprobado": 1796297144.4342349
  },
  "fc-191487414": {
   "visto": "2026-11-27T13:50",
@@ -4222,7 +4234,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202112.1651795
+  "comprobado": 1796297147.5331678
  },
  "pc-69232313583.109200": {
   "visto": "2026-11-27T13:50",
@@ -4241,7 +4253,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202114.3106875
+  "comprobado": 1796297150.080668
  },
  "pc-69248232201.106100": {
   "visto": "2026-11-27T13:50",
@@ -4260,7 +4272,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202116.3244345
+  "comprobado": 1796297155.0460842
  },
  "pc-69266256732.100200": {
   "visto": "2026-11-27T13:50",
@@ -4279,7 +4291,7 @@
    ]
   ],
   "avisado": "2026-11-27T13:51",
-  "comprobado": 1796202118.9016824
+  "comprobado": 1796297157.737011
  },
  "pc-69262545892.109200": {
   "visto": "2026-11-27T13:50",
@@ -4506,7 +4518,7 @@
    ]
   ],
   "avisado": "2026-11-27T22:48",
-  "comprobado": 1796202120.8514442
+  "comprobado": 1796297160.524992
  },
  "fc-191517935": {
   "visto": "2026-11-27T22:48",
@@ -4567,7 +4579,7 @@
    ]
   ],
   "avisado": "2026-11-27T22:48",
-  "comprobado": 1796202122.0909967
+  "comprobado": 1796297162.5380468
  },
  "pc-69232887129.109200": {
   "visto": "2026-11-27T22:48",
@@ -4586,7 +4598,7 @@
    ]
   ],
   "avisado": "2026-11-27T22:48",
-  "comprobado": 1796202123.927034
+  "comprobado": 1796297164.3537755
  },
  "pc-945856910042591.109800": {
   "visto": "2026-11-27T22:48",
@@ -4766,7 +4778,7 @@
    ]
   ],
   "avisado": "2026-11-30T23:24",
-  "comprobado": 1796202125.2945
+  "comprobado": 1796297166.8342056
  },
  "fc-191540976": {
   "visto": "2026-11-30T23:24",
@@ -4869,7 +4881,7 @@
    ]
   ],
   "avisado": "2026-11-30T23:24",
-  "comprobado": 1796202126.6040645
+  "comprobado": 1796297169.0816746
  },
  "fc-191540988": {
   "visto": "2026-11-30T23:24",
@@ -4978,7 +4990,7 @@
    ]
   ],
   "avisado": "2026-11-30T23:24",
-  "comprobado": 1796202129.3032043
+  "comprobado": 1796297171.9057808
  },
  "pc-69186235623.100500": {
   "visto": "2026-11-30T23:24",
@@ -5018,7 +5030,7 @@
    ]
   ],
   "avisado": "2026-11-30T23:24",
-  "comprobado": 1796202131.981446
+  "comprobado": 1796297174.2712905
  },
  "pc-69246334459.100500": {
   "visto": "2026-11-30T23:24",
@@ -5051,7 +5063,7 @@
    ]
   ],
   "avisado": "2026-11-30T23:24",
-  "comprobado": 1796202134.8370075
+  "comprobado": 1796297177.4895225
  },
  "pc-61670859907.100500": {
   "visto": "2026-11-30T23:24",
@@ -5175,7 +5187,7 @@
    ]
   ],
   "avisado": "2026-12-02T10:00",
-  "comprobado": 1796202136.7940898
+  "comprobado": 1796297179.5246625
  },
  "fc-188321017": {
   "visto": "2026-12-02T10:00",
@@ -5201,7 +5213,7 @@
    ]
   ],
   "avisado": "2026-12-02T10:00",
-  "comprobado": 1796202138.5232844
+  "comprobado": 1796297182.1767948
  },
  "fc-191143394": {
   "visto": "2026-12-02T10:00",
@@ -5325,5 +5337,355 @@
   "motivo": "distrito ",
   "precio": 1400,
   "url": "https://www.idealista.com/inmueble/113209936/"
+ },
+ "fc-191565736": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "precio 750",
+  "precio": 750,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/aire-acondicionado-calefaccion/191565736/d"
+ },
+ "fc-191560181": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1600,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/calefaccion-ascensor/191560181/d",
+  "msgs": [
+   [
+    "6223076851",
+    264
+   ],
+   [
+    "6223076851",
+    265
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297184.813471
+ },
+ "fc-191559560": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1250,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/calefaccion-terraza-amueblado/191559560/d",
+  "msgs": [
+   [
+    "6223076851",
+    254
+   ],
+   [
+    "6223076851",
+    255
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297187.1545496
+ },
+ "fc-188090977": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 950,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/amueblado/188090977/d",
+  "msgs": [
+   [
+    "6223076851",
+    256
+   ],
+   [
+    "6223076851",
+    257
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297190.0830817
+ },
+ "fc-191565781": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1376,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/calefaccion-parking-terraza-ascensor-amueblado/191565781/d",
+  "msgs": [
+   [
+    "6223076851",
+    252
+   ],
+   [
+    "6223076851",
+    253
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297192.1645007
+ },
+ "fc-191559692": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1200,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/terraza-ascensor-amueblado/191559692/d",
+  "msgs": [
+   [
+    "6223076851",
+    266
+   ],
+   [
+    "6223076851",
+    267
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297193.750502
+ },
+ "fc-191557210": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1200,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/terraza-ascensor-amueblado/191557210/d",
+  "msgs": [
+   [
+    "6223076851",
+    262
+   ],
+   [
+    "6223076851",
+    263
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297196.2140677
+ },
+ "fc-191562165": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "amueblado=no",
+  "precio": 1350,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/aire-acondicionado-calefaccion-ascensor-no-amueblado/191562165/d"
+ },
+ "fc-191562162": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1200,
+  "url": "https://www.fotocasa.es/es/alquiler/vivienda/madrid-capital/calefaccion-ascensor-amueblado/191562162/d",
+  "msgs": [
+   [
+    "6223076851",
+    260
+   ],
+   [
+    "6223076851",
+    261
+   ]
+  ],
+  "avisado": "2026-12-03T12:24",
+  "comprobado": 1796297199.1564434
+ },
+ "pc-70041217045.100500": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "precio 1750",
+  "precio": 1750,
+  "url": "https://www.pisos.com/alquilar/piso-cortes_huertas28014-70041217045_100500/"
+ },
+ "pc-70035635964.100500": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1300,
+  "url": "https://www.pisos.com/alquilar/piso-goya-70035635964_100500/"
+ },
+ "pc-70063672122.108900": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1600,
+  "url": "https://www.pisos.com/alquilar/piso-goya28009-70063672122_108900/"
+ },
+ "pc-70063588435.100500": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "precio 1650",
+  "precio": 1650,
+  "url": "https://www.pisos.com/alquilar/atico-adelfas-70063588435_100500/"
+ },
+ "pc-70061893368.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1500,
+  "url": "https://www.pisos.com/alquilar/piso-retiro_pacifico-70061893368_109200/"
+ },
+ "pc-68382983152.105000": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "precio 1795",
+  "precio": 1795,
+  "url": "https://www.pisos.com/alquilar/piso-palos_de_moguer-68382983152_105000/"
+ },
+ "pc-70093823893.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1480,
+  "url": "https://www.pisos.com/alquilar/piso-chamartin_prosperidad-70093823893_109200/"
+ },
+ "pc-70018693780.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1090,
+  "url": "https://www.pisos.com/alquilar/piso-moncloa_aravaca-70018693780_109200/"
+ },
+ "pc-69266599725.106100": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 950,
+  "url": "https://www.pisos.com/alquilar/piso-madrid_capital_zona_urbana-69266599725_106100/"
+ },
+ "pc-70014771240.106100": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1300,
+  "url": "https://www.pisos.com/alquilar/piso-puerta_del_angel-70014771240_106100/"
+ },
+ "pc-70072166431.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1250,
+  "url": "https://www.pisos.com/alquilar/piso-puerta_del_angel-70072166431_109200/"
+ },
+ "pc-70050105382.106100": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "amueblado=no",
+  "precio": 1600,
+  "url": "https://www.pisos.com/alquilar/piso-lucero-70050105382_106100/"
+ },
+ "pc-70002023801.108700": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1300,
+  "url": "https://www.pisos.com/alquilar/piso-carabanchel_vista_alegre28047-70002023801_108700/"
+ },
+ "pc-70039128916.108700": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1300,
+  "url": "https://www.pisos.com/alquilar/piso-carabanchel_vista_alegre-70039128916_108700/"
+ },
+ "pc-70066224552.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1376,
+  "url": "https://www.pisos.com/alquilar/piso-san_fermin-70066224552_109200/"
+ },
+ "pc-70015696122.106400": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1600,
+  "url": "https://www.pisos.com/alquilar/piso-madrid_capital_zona_urbana-70015696122_106400/"
+ },
+ "pc-70064302942.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1200,
+  "url": "https://www.pisos.com/alquilar/piso-opanel-70064302942_109200/"
+ },
+ "pc-69176899207.104700": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "precio 1800",
+  "precio": 1800,
+  "url": "https://www.pisos.com/alquilar/piso-carabanchel_san_isidro-69176899207_104700/"
+ },
+ "pc-70093877174.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "amueblado=no",
+  "precio": 1350,
+  "url": "https://www.pisos.com/alquilar/piso-vinateros-70093877174_109200/"
+ },
+ "pc-70067445994.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1200,
+  "url": "https://www.pisos.com/alquilar/piso-casco_historico_de_vallecas-70067445994_109200/"
+ },
+ "pc-70031081163.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "pequeño",
+  "precio": 1495,
+  "url": "https://www.pisos.com/alquilar/piso-san_blas_simancas-70031081163_109200/"
+ },
+ "pc-70003322229.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "distrito San Blas",
+  "precio": 1295,
+  "url": "https://www.pisos.com/alquilar/piso-arcos-70003322229_109200/"
+ },
+ "pc-70004071848.109200": {
+  "visto": "2026-12-03T12:24",
+  "ok": true,
+  "motivo": "",
+  "precio": 1200,
+  "url": "https://www.pisos.com/alquilar/piso-ciudad_lineal_quintana-70004071848_109200/"
+ },
+ "id-82093769": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/82093769/"
+ },
+ "id-113225553": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/113225553/"
+ },
+ "id-113226154": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/113226154/"
+ },
+ "id-113226919": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/113226919/"
+ },
+ "id-113228355": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/113228355/"
+ },
+ "id-113232903": {
+  "visto": "2026-12-03T12:24",
+  "ok": false,
+  "motivo": "faltan datos",
+  "precio": null,
+  "url": "https://www.idealista.com/inmueble/113232903/"
  }
 }
